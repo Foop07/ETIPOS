@@ -1,10 +1,10 @@
 {
-  "token": "rrqXoWsuTcFrFwF_5WFaLqAu3CatJLMI",
-  "filename": "Screenshot (281).png",
+  "token": "2VSwvpfKmqs3idsiayzL7D55aX8Iyxnj",
+  "filename": "Screenshot (297).png",
   "content_type": "image/png",
-  "size_bytes": 1060374,
-  "created_at": 1794647800.7679443,
-  "expires_at": 1794734200.7679443,
+  "size_bytes": 1142885,
+  "created_at": 1795154284.3200514,
+  "expires_at": 1795240684.3200514,
   "ttl_seconds": 86400,
   "triage_report": {
     "interesting_imports": [],
@@ -20,7 +20,7 @@
       "is_double_extension": false,
       "is_executable": false
     },
-    "entropy": 7.995,
+    "entropy": 7.993,
     "indicators": [],
     "yara_matches": [],
     "pdf_analysis": null,

@@ -1,10 +1,10 @@
 {
-  "token": "sIPpTnnf4rpxlsorOEkrr9O7S5U2b2rn",
-  "filename": "Screenshot (285).png",
-  "content_type": "image/png",
-  "size_bytes": 1382416,
-  "created_at": 1794647876.8167858,
-  "expires_at": 1794734276.8167858,
+  "token": "wQH__8nQPGoFOzBWVYv-4BpVRUkQFSBV",
+  "filename": "AL_L_playful_piano.ogg",
+  "content_type": "audio/ogg",
+  "size_bytes": 247221,
+  "created_at": 1795084022.7926748,
+  "expires_at": 1795170422.7926748,
   "ttl_seconds": 86400,
   "triage_report": {
     "interesting_imports": [],
@@ -12,15 +12,15 @@
     "verdict": "SAFE",
     "stage": "TIER_2_PASSED",
     "file_info": {
-      "claimed_extension": "png",
-      "actual_type": "png",
-      "mime_type": "image/png",
+      "claimed_extension": "ogg",
+      "actual_type": "ogg",
+      "mime_type": "audio/ogg",
       "confidence": 100.0,
       "is_spoofed": false,
       "is_double_extension": false,
       "is_executable": false
     },
-    "entropy": 7.992,
+    "entropy": 7.856,
     "indicators": [],
     "yara_matches": [],
     "pdf_analysis": null,
@@ -28,20 +28,7 @@
     "xlsx_analysis": null,
     "pptx_analysis": null,
     "zip_analysis": null,
-    "image_analysis": {
-      "available": true,
-      "format": "PNG",
-      "width": 1920,
-      "height": 1080,
-      "mode": "RGBA",
-      "animated": false,
-      "frame_count": 1,
-      "metadata": {
-        "bit_depth": 8
-      },
-      "urls": [],
-      "indicators": []
-    },
+    "image_analysis": null,
     "svg_analysis": null,
     "html_analysis": null,
     "javascript_analysis": null,
